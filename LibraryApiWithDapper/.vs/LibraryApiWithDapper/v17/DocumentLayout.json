@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\repositorie\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\repositorie\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\data\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\repositorie\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\repositorie\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\dtos\\bookupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\dtos\\bookupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\libraryapiwithdapper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\libraryapiwithdapper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\dtos\\bookcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\dtos\\bookcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|c:\\users\\aadhish chavan\\desktop\\libraryapi\\libraryapiwithdapper\\libraryapiwithdapper\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{685D88B6-26AF-4548-9D04-0BDEB1752C82}|LibraryApiWithDapper\\LibraryApiWithDapper.csproj|solutionrelative:libraryapiwithdapper\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\DTOs\\BookUpdateDto.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\DTOs\\BookUpdateDto.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\DTOs\\BookUpdateDto.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\DTOs\\BookUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:03:18.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:46:07.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Program.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Program.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:44:20.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Repositorie\\BookRepository.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Repositorie\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Repositorie\\BookRepository.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Repositorie\\BookRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAYwF0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:43:19.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Repositorie\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Repositorie\\IBookRepository.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Repositorie\\IBookRepository.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Repositorie\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:42:45.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibraryApiWithDapper",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\LibraryApiWithDapper.csproj",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\LibraryApiWithDapper.csproj",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\LibraryApiWithDapper.csproj",
+              "RelativeToolTip": "LibraryApiWithDapper\\LibraryApiWithDapper.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-30T12:41:45.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\DTOs\\BookCreateDto.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\DTOs\\BookCreateDto.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\DTOs\\BookCreateDto.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\DTOs\\BookCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:38:21.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:37:36.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Models\\Author.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:37:04.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Data\\DapperContext.cs",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\Data\\DapperContext.cs",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\Data\\DapperContext.cs",
+              "RelativeToolTip": "LibraryApiWithDapper\\Data\\DapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:36:14.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryApiWithDapper\\appsettings.json",
+              "ToolTip": "C:\\Users\\aadhish chavan\\Desktop\\LibraryApi\\LibraryApiWithDapper\\LibraryApiWithDapper\\appsettings.json",
+              "RelativeToolTip": "LibraryApiWithDapper\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T12:35:21.941Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
